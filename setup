@@ -1,0 +1,24 @@
+Livekit API
+
+Python installation
+ 
+python - m venv venv for creating environment
+
+venv\Scripts\activate for activating the environment
+
+Updating the requirements.txt file
+
+pip install -r .\requirements for downloading the requirements
+
+Setup Env file
+
+livekit agent voice agent.py setup
+
+python .\agent.py console for starting it on local
+
+prompts.py Updation with session and agent instruction how agent should work and in between sessions
+
+N8N MCP server so that tools can be used in server
+
+Updating prompt using pip install tzdata for time in prompts
+
